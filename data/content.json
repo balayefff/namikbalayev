@@ -1,0 +1,105 @@
+{
+  "info": {
+    "name": "Atelier Ember",
+    "tagline": "Modern cuisine. Calm rituals.",
+    "about": "Atelier Ember is a local destination for refined comfort. Every plate honors seasonal produce, slow cooking, and a quiet sense of celebration.",
+    "philosophy": "We pair minimalist design with bold, thoughtful flavors. Our kitchen prioritizes artisan techniques, low waste, and a welcoming rhythm for every guest.",
+    "address": "24 Rue Solace, Old Town District",
+    "hours": "Mon-Thu 12:00-22:00 | Fri-Sat 12:00-23:30 | Sun 12:00-20:00",
+    "contact": "+1 (555) 614-2398 | hello@atelierember.com",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+  },
+  "menuCategories": [
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "description": "Botanical cocktails, rare teas, and crafted refreshments."
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "description": "Seasonal plates designed for sharing or savoring." 
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "description": "Soft finishes with a refined, modern edge."
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "ember-tonic",
+      "categoryId": "drinks",
+      "name": "Ember Tonic",
+      "description": "Citrus peel, tonic botanicals, smoked rosemary.",
+      "price": "$8",
+      "image": "/images/drink.svg",
+      "featured": true
+    },
+    {
+      "id": "garden-spritz",
+      "categoryId": "drinks",
+      "name": "Garden Spritz",
+      "description": "Blood orange, floral vermouth, sparkling mineral.",
+      "price": "$10",
+      "image": "/images/drink.svg",
+      "featured": false
+    },
+    {
+      "id": "ember-risotto",
+      "categoryId": "food",
+      "name": "Charcoal Risotto",
+      "description": "Aged parmesan, mushroom glaze, black garlic.",
+      "price": "$22",
+      "image": "/images/dish.svg",
+      "featured": true
+    },
+    {
+      "id": "citrus-duck",
+      "categoryId": "food",
+      "name": "Citrus Duck",
+      "description": "Slow roasted, orange jus, herb oil.",
+      "price": "$28",
+      "image": "/images/dish.svg",
+      "featured": false
+    },
+    {
+      "id": "silk-tart",
+      "categoryId": "desserts",
+      "name": "Silk Tart",
+      "description": "Vanilla bean custard, almond crumble.",
+      "price": "$11",
+      "image": "/images/dessert.svg",
+      "featured": true
+    },
+    {
+      "id": "ember-mousse",
+      "categoryId": "desserts",
+      "name": "Ember Mousse",
+      "description": "Dark cocoa, olive oil, sea salt.",
+      "price": "$10",
+      "image": "/images/dessert.svg",
+      "featured": false
+    }
+  ],
+  "gallery": [
+    {
+      "id": "ambient-1",
+      "title": "Quiet Glow",
+      "description": "Soft lighting and a calm mood for evenings.",
+      "image": "/images/hero.svg"
+    },
+    {
+      "id": "ambient-2",
+      "title": "Chef's Pass",
+      "description": "A glimpse into the open kitchen rhythm.",
+      "image": "/images/dish.svg"
+    },
+    {
+      "id": "ambient-3",
+      "title": "Signature Dessert",
+      "description": "A minimalist finish to a shared table.",
+      "image": "/images/dessert.svg"
+    }
+  ]
+}
