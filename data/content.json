@@ -1,0 +1,128 @@
+{
+  "restaurant": {
+    "name": "Milk & Ember",
+    "tagline": "An intimate dining room for calm evenings and bold flavors.",
+    "about": "Milk & Ember is a contemporary restaurant rooted in local ingredients and patient craft. Every plate is restrained, precise, and designed to let the ingredients speak.",
+    "story": "Founded by a team of chefs and designers, the restaurant blends minimalism with warmth. The space is intentionally quiet so every detail has room to breathe.",
+    "philosophy": "We focus on seasonal produce, a calm dining rhythm, and meticulous technique. The result is a menu that feels both familiar and elevated.",
+    "address": "18 Gray Blue Avenue, Old Town",
+    "hours": "Mon–Sun: 12:00–22:30",
+    "phone": "+1 (555) 412-9988",
+    "email": "hello@milkember.com",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+  },
+  "pageCopy": {
+    "home": {
+      "eyebrow": "Modern Restaurant",
+      "atmosphereTitle": "Tonight's atmosphere",
+      "atmosphereText": "Low light, calm service, and a refined tasting flow.",
+      "aboutTitle": "Quiet, intentional hospitality.",
+      "menuTitle": "Refined plates and calm pairings.",
+      "galleryTitle": "Atmosphere in focus.",
+      "ctaEyebrow": "Reserve"
+    },
+    "about": {
+      "title": "Our story, calm and precise.",
+      "subtitle": "Design, craft, and the rhythm of a quiet dining room."
+    },
+    "menu": {
+      "title": "Seasonal plates, refined details.",
+      "subtitle": "Every item is prepared with intention and calm focus."
+    },
+    "gallery": {
+      "title": "Atmosphere, captured.",
+      "subtitle": "Quiet moments that define the dining experience."
+    },
+    "location": {
+      "title": "Visit our dining room.",
+      "subtitle": "We are located in the heart of the city, designed for calm evenings."
+    }
+  },
+  "aboutSections": [
+    {
+      "id": "ambience",
+      "title": "Design & ambience",
+      "text": "A minimalist palette, soft lighting, and tactile materials keep the dining experience focused on the plates and people."
+    },
+    {
+      "id": "hospitality",
+      "title": "Thoughtful hospitality",
+      "text": "Our team curates each evening with quiet confidence, delivering a polished but unhurried rhythm."
+    }
+  ],
+  "cta": {
+    "title": "Come by for a quiet, memorable evening.",
+    "subtitle": "Reserve a table or plan your visit."
+  },
+  "menuCategories": [
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "description": "Signature pours, calm aromatics, and curated pairings."
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "description": "Seasonal plates with a modern, refined touch."
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "description": "Delicate finales with restrained sweetness."
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "d1",
+      "categoryId": "drinks",
+      "name": "Smoked Citrus Tonic",
+      "description": "Cold-brewed tea, citrus peel, mineral water.",
+      "price": "$9",
+      "image": "https://images.unsplash.com/photo-1481391032119-d89fee407e44?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "f1",
+      "categoryId": "food",
+      "name": "Charred Market Vegetables",
+      "description": "Seasonal vegetables, herb oil, ember salt.",
+      "price": "$18",
+      "image": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "f2",
+      "categoryId": "food",
+      "name": "Roasted Grain Bowl",
+      "description": "Ancient grains, preserved lemon, crisp greens.",
+      "price": "$22",
+      "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "ds1",
+      "categoryId": "desserts",
+      "name": "Vanilla Ash Créme",
+      "description": "Silken custard, vanilla ash, fig syrup.",
+      "price": "$12",
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "title": "Calm dining room",
+      "description": "Warm lighting and a minimalist palette.",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "g2",
+      "title": "Signature plating",
+      "description": "Focus on texture and contrast.",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "g3",
+      "title": "Open kitchen",
+      "description": "A quiet view into the craft.",
+      "image": "https://images.unsplash.com/photo-1421622548261-c45bfe178854?auto=format&fit=crop&w=900&q=80"
+    }
+  ]
+}
